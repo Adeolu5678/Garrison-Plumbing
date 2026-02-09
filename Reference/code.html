@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Garrison Plumbing - Industrial Precision</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#F59E0B", // Industrial Amber
+                        "background-dark": "#0F172A", // Deep Slate
+                        "background-light": "#F8FAFC", // Light Slate for contrast if needed
+                        "accent-blue": "#0EA5E9", // Sky Blue
+                        "accent-red": "#EF4444", // Red for Emergency
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["DM Sans", "sans-serif"],
+                    },
+                    boxShadow: {
+                        'hard': '4px 4px 0px 0px rgba(0,0,0,1)',
+                        'hard-sm': '2px 2px 0px 0px rgba(0,0,0,1)',
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom Utilities for Neo-Brutalist feel */
+        .border-thick {
+            border-width: 2px;
+        }
+        .text-shadow-hard {
+            text-shadow: 2px 2px 0px #000;
+        }
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-background-dark text-white font-body selection:bg-primary selection:text-black overflow-x-hidden">
+<!-- Navigation -->
+<nav class="sticky top-0 z-50 w-full bg-background-dark border-b-2 border-white/20">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<!-- Logo -->
+<div class="flex-shrink-0 flex items-center gap-3">
+<div class="w-10 h-10 bg-primary border-2 border-white flex items-center justify-center transform rotate-45 shadow-hard-sm">
+<span class="material-symbols-outlined text-black transform -rotate-45" style="font-size: 24px; font-variation-settings: 'FILL' 1;">
+                            water_drop
+                        </span>
+</div>
+<span class="font-display font-bold text-2xl tracking-tighter uppercase">GARRISON</span>
+</div>
+<!-- Desktop Menu -->
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-sm font-bold uppercase tracking-wider hover:text-primary transition-colors" href="#services">Services</a>
+<a class="text-sm font-bold uppercase tracking-wider hover:text-primary transition-colors" href="#about">About</a>
+<a class="text-sm font-bold uppercase tracking-wider hover:text-primary transition-colors" href="#contact">Contact</a>
+<button class="bg-primary text-black font-display font-bold px-6 py-2 border-2 border-black shadow-hard hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all uppercase">
+                        Get Garrison
+                    </button>
+</div>
+<!-- Mobile menu button -->
+<div class="md:hidden flex items-center">
+<button class="text-white hover:text-primary p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative w-full border-b-2 border-accent-blue overflow-hidden">
+<div class="absolute inset-0 z-0">
+<!-- Abstract industrial pipes background -->
+<img alt="High contrast black and white industrial pipes" class="w-full h-full object-cover opacity-30 grayscale contrast-125" data-alt="Gritty industrial pipes close up black and white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2CGY8i_9u8TxmNZIojQSBSXjZRHCRoygrKB0XV-ew8TTbfnS0wJK1XAeURCPBL9ReffzpakNVtqZ74Lo_FdGZsGeESb7EjdEAUp5mxtR-iVwHHgCdbtuGwGcP8YPqsVXYYGXwfsYtxV8xFN2My3cEXp8ptfo_shhbtcPq-cJxfD2saM1Bl7c9q_uOz99fQp0xD-_aZgIz9-dPj-g7o7Nq1XrP5eqG22BPMY4X465VCJkQDBXv368RaX-_bT1gkGLXw2c28_vuozxh"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background-dark via-background-dark/80 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32 flex flex-col gap-8">
+<div class="max-w-3xl">
+<h1 class="font-display font-black text-6xl md:text-8xl leading-[0.9] tracking-tighter mb-6 uppercase text-white drop-shadow-lg">
+                    Plumbing.<br/>
+<span class="text-primary">Done.</span><br/>
+                    Right.
+                </h1>
+<p class="text-lg md:text-xl text-gray-300 max-w-xl font-medium leading-relaxed mb-8 border-l-4 border-primary pl-6">
+                    Industrial precision for your home. We fix leaks, install systems, and handle the dirty work. Fast.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-primary text-black font-display font-bold text-lg px-8 py-4 border-2 border-white shadow-hard hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all uppercase flex items-center justify-center gap-2 group">
+<span class="material-symbols-outlined group-hover:animate-pulse">call</span>
+                        Call Now
+                    </button>
+<button class="bg-transparent text-white font-display font-bold text-lg px-8 py-4 border-2 border-white hover:bg-white hover:text-black transition-all uppercase">
+                        View Rates
+                    </button>
+</div>
+</div>
+</div>
+<!-- Decorative industrial tape strip -->
+<div class="absolute bottom-0 left-0 w-full h-4 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgdmlld0JveD0iMCAwIDQwIDQwIj48ZyBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxwYXRoIGQ9Ik0wIDQwaDQwVjBIMHZnIiBmaWxsPSIjRjU5RTBCIi8+PHBhdGggZD0iTTAgNDBMMzUgMGg1TDAgNDB6IiBmaWxsPSIjMDAwMDAwIiBmaWxsLW9wYWNpdHk9IjAuMSIvPjwvZz48L3N2Zz4=')]"></div>
+</header>
+<!-- Services Grid (Bento) -->
+<section class="py-20 bg-background-dark relative" id="services">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 border-b-2 border-white/10 pb-6">
+<div>
+<h2 class="font-display font-bold text-4xl md:text-5xl uppercase tracking-tight">Our Services</h2>
+<p class="text-gray-400 mt-2 font-mono text-sm">// SYSTEM DIAGNOSTICS &amp; REPAIR</p>
+</div>
+<div class="hidden md:block">
+<span class="material-symbols-outlined text-4xl text-white/20">grid_view</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Card 1: Emergency -->
+<div class="group relative bg-background-dark border-2 border-accent-red p-8 flex flex-col justify-between h-[320px] hover:bg-accent-red/5 transition-colors duration-300">
+<div class="absolute top-4 right-4 text-accent-red opacity-50 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-4xl">warning</span>
+</div>
+<div class="w-12 h-12 bg-accent-red text-black flex items-center justify-center border-2 border-accent-red mb-6 shadow-[4px_4px_0px_0px_#EF4444]">
+<span class="material-symbols-outlined">build</span>
+</div>
+<div>
+<h3 class="font-display font-bold text-2xl uppercase mb-3 text-white group-hover:text-accent-red transition-colors">Emergency</h3>
+<p class="text-gray-400 text-sm leading-relaxed">24/7 rapid response for leaks, bursts, and catastrophic failures. We mobilize immediately.</p>
+</div>
+<div class="mt-6 pt-6 border-t border-accent-red/30">
+<span class="font-mono text-xs text-accent-red uppercase tracking-widest">Priority Access // 01</span>
+</div>
+</div>
+<!-- Card 2: New Build -->
+<div class="group relative bg-background-dark border-2 border-accent-blue p-8 flex flex-col justify-between h-[320px] hover:bg-accent-blue/5 transition-colors duration-300">
+<div class="absolute top-4 right-4 text-accent-blue opacity-50 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-4xl">architecture</span>
+</div>
+<div class="w-12 h-12 bg-accent-blue text-black flex items-center justify-center border-2 border-accent-blue mb-6 shadow-[4px_4px_0px_0px_#0EA5E9]">
+<span class="material-symbols-outlined">draw</span>
+</div>
+<div>
+<h3 class="font-display font-bold text-2xl uppercase mb-3 text-white group-hover:text-accent-blue transition-colors">New Build</h3>
+<p class="text-gray-400 text-sm leading-relaxed">Full system installation for new construction. Blueprints to flowing water.</p>
+</div>
+<div class="mt-6 pt-6 border-t border-accent-blue/30">
+<span class="font-mono text-xs text-accent-blue uppercase tracking-widest">Installation // 02</span>
+</div>
+</div>
+<!-- Card 3: Remodels -->
+<div class="group relative bg-background-dark border-2 border-white p-8 flex flex-col justify-between h-[320px] hover:bg-white/5 transition-colors duration-300">
+<div class="absolute top-4 right-4 text-white opacity-50 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-4xl">foundation</span>
+</div>
+<div class="w-12 h-12 bg-white text-black flex items-center justify-center border-2 border-white mb-6 shadow-[4px_4px_0px_0px_#FFFFFF]">
+<span class="material-symbols-outlined">house</span>
+</div>
+<div>
+<h3 class="font-display font-bold text-2xl uppercase mb-3 text-white group-hover:text-white transition-colors">Remodels</h3>
+<p class="text-gray-400 text-sm leading-relaxed">Modernizing plumbing infrastructure. Pipe replacement and fixture upgrades.</p>
+</div>
+<div class="mt-6 pt-6 border-t border-white/30">
+<span class="font-mono text-xs text-white uppercase tracking-widest">Renovation // 03</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust / Badge Section -->
+<section class="py-16 bg-accent-blue border-y-2 border-black text-background-dark relative overflow-hidden">
+<!-- Texture overlay -->
+<div class="absolute inset-0 opacity-10" style="background-image: repeating-linear-gradient(45deg, #000 0, #000 1px, transparent 0, transparent 50%); background-size: 10px 10px;"></div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left">
+<div class="flex flex-col">
+<span class="font-mono font-bold text-xl tracking-widest mb-2 opacity-80">REGISTRATION DATA</span>
+<h2 class="font-display font-black text-5xl md:text-7xl uppercase tracking-tighter">
+                        Licensed <span class="block lg:inline text-white text-shadow-hard">#M-42199</span>
+</h2>
+</div>
+<div class="h-px w-full lg:w-32 bg-black/30 hidden lg:block"></div>
+<div class="border-4 border-black p-4 inline-block bg-primary shadow-hard transform -rotate-1">
+<p class="font-display font-bold text-2xl uppercase leading-none px-4 py-2">
+                        Serving Buda<br/>&amp; Austin
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Feature Split Section -->
+<section class="py-24 bg-background-dark relative">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col lg:flex-row gap-12 items-stretch">
+<!-- Image Side -->
+<div class="lg:w-1/2 relative min-h-[400px]">
+<div class="absolute inset-0 border-2 border-primary transform translate-x-4 translate-y-4"></div>
+<div class="relative h-full border-2 border-white overflow-hidden bg-gray-800">
+<img alt="Industrial worker welding pipes" class="w-full h-full object-cover grayscale contrast-125 hover:grayscale-0 transition-all duration-500" data-alt="Close up of industrial pipe welding sparks black and white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkTYLdROBKX8JjX34594MELjw7Yw__3opgxmUlBcZtY_5T1B1o8aN3lvWco66e7BHxvlf0cnVgPxGaaWmoZq8UuKV86PIeDzDM-jdr4U-R1EvDLge8ZylCVpz3xj65wKDpjWyNXC2FTr6ZHVhH7LY0IOUcGKDRcwXXOq-u2_xaNFoCaHAeCV4F6XQBe1MXocxg5J_wXwd5KAS-62kn4dfQVJL5jj2MNs0ZBK5tlyNfssJO7tYPK7I0J5Iw9YxiOnx-9lh6lcjAXWY_"/>
+<!-- Overlay Tag -->
+<div class="absolute bottom-0 left-0 bg-primary text-black font-mono text-xs font-bold px-4 py-2 uppercase border-t-2 border-r-2 border-black">
+                            Site Ops: Active
+                        </div>
+</div>
+</div>
+<!-- Content Side -->
+<div class="lg:w-1/2 flex flex-col justify-center">
+<div class="flex items-center gap-4 mb-6">
+<div class="h-px w-12 bg-primary"></div>
+<span class="font-mono text-primary uppercase tracking-widest text-sm">Why Garrison</span>
+</div>
+<h2 class="font-display font-bold text-4xl md:text-5xl uppercase leading-tight mb-6">
+                        Built for <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-500">Durability.</span>
+</h2>
+<p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                        We don't do band-aid fixes. We engineer solutions that last. Our team brings industrial-grade standards to residential and commercial projects alike. If you want it done once, call Garrison.
+                    </p>
+<ul class="space-y-4 mb-10">
+<li class="flex items-center gap-4 group">
+<div class="w-8 h-8 border-2 border-white flex items-center justify-center group-hover:bg-primary group-hover:border-primary group-hover:text-black transition-colors">
+<span class="material-symbols-outlined text-sm">check</span>
+</div>
+<span class="font-display font-bold text-lg uppercase">Zero Compromise on Materials</span>
+</li>
+<li class="flex items-center gap-4 group">
+<div class="w-8 h-8 border-2 border-white flex items-center justify-center group-hover:bg-primary group-hover:border-primary group-hover:text-black transition-colors">
+<span class="material-symbols-outlined text-sm">check</span>
+</div>
+<span class="font-display font-bold text-lg uppercase">Upfront Pricing Models</span>
+</li>
+<li class="flex items-center gap-4 group">
+<div class="w-8 h-8 border-2 border-white flex items-center justify-center group-hover:bg-primary group-hover:border-primary group-hover:text-black transition-colors">
+<span class="material-symbols-outlined text-sm">check</span>
+</div>
+<span class="font-display font-bold text-lg uppercase">10-Year Workmanship Warranty</span>
+</li>
+</ul>
+<a class="inline-flex items-center gap-2 text-primary font-bold uppercase tracking-wider hover:text-white transition-colors group w-fit" href="#contact">
+                        Start a Project 
+                        <span class="material-symbols-outlined transform group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-black border-t-2 border-white/20 pt-16 pb-8" id="contact">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-4 gap-12 border-b-2 border-white/10 pb-12">
+<!-- Col 1: Brand -->
+<div class="lg:col-span-1">
+<div class="flex items-center gap-2 mb-6">
+<div class="w-8 h-8 bg-primary flex items-center justify-center transform rotate-45">
+<span class="material-symbols-outlined text-black transform -rotate-45 text-sm">water_drop</span>
+</div>
+<span class="font-display font-bold text-xl uppercase tracking-tighter">GARRISON</span>
+</div>
+<p class="text-gray-500 text-sm mb-6">
+                        Heavy-duty plumbing solutions for the modern world. No nonsense. Just results.
+                    </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 border border-white/30 flex items-center justify-center hover:bg-white hover:text-black transition-colors" href="#">
+<span class="font-display font-bold">IG</span>
+</a>
+<a class="w-10 h-10 border border-white/30 flex items-center justify-center hover:bg-white hover:text-black transition-colors" href="#">
+<span class="font-display font-bold">FB</span>
+</a>
+<a class="w-10 h-10 border border-white/30 flex items-center justify-center hover:bg-white hover:text-black transition-colors" href="#">
+<span class="font-display font-bold">LI</span>
+</a>
+</div>
+</div>
+<!-- Col 2: Contact Info -->
+<div class="lg:col-span-1">
+<h3 class="font-mono text-primary text-sm uppercase tracking-widest mb-6">Contact Grid</h3>
+<ul class="space-y-4">
+<li class="flex flex-col">
+<span class="text-xs text-gray-500 uppercase">Emergency Line</span>
+<a class="text-white font-bold hover:text-primary transition-colors text-lg" href="tel:+15125550123">(512) 555-0123</a>
+</li>
+<li class="flex flex-col">
+<span class="text-xs text-gray-500 uppercase">Email Protocol</span>
+<a class="text-white font-bold hover:text-primary transition-colors" href="mailto:dispatch@garrison.com">dispatch@garrison.com</a>
+</li>
+<li class="flex flex-col">
+<span class="text-xs text-gray-500 uppercase">HQ Coordinates</span>
+<span class="text-white">880 Industrial Blvd, Suite 400<br/>Austin, TX 78745</span>
+</li>
+</ul>
+</div>
+<!-- Col 3: Quick Links -->
+<div class="lg:col-span-1">
+<h3 class="font-mono text-primary text-sm uppercase tracking-widest mb-6">Navigation</h3>
+<ul class="space-y-2">
+<li><a class="text-gray-400 hover:text-white uppercase font-bold text-sm tracking-wide" href="#">Residential Services</a></li>
+<li><a class="text-gray-400 hover:text-white uppercase font-bold text-sm tracking-wide" href="#">Commercial Systems</a></li>
+<li><a class="text-gray-400 hover:text-white uppercase font-bold text-sm tracking-wide" href="#">Leak Detection</a></li>
+<li><a class="text-gray-400 hover:text-white uppercase font-bold text-sm tracking-wide" href="#">Careers</a></li>
+<li><a class="text-gray-400 hover:text-white uppercase font-bold text-sm tracking-wide" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<!-- Col 4: Map -->
+<div class="lg:col-span-1 h-48 lg:h-auto relative border-2 border-white/20 filter grayscale hover:grayscale-0 transition-all">
+<img alt="Map of Austin area" class="w-full h-full object-cover" data-location="Austin, Texas" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_q6oO3bS0gCwZggGKa8eSDUfOjxunUj6vNq-peWbFOebdotP3-3-U4lacr36Rqwf6P6SOMUeIjoI7kxvpgKpE6f8x01tN9VkLZG_tIsFeET-KVCPp8UWJ9wSxEapSOprIQ6zVwU3rDIz6NAbonBQIO35rSQEyJ4424U-SqEITN_hQ5xrtdvcB0EtMLS0FzOtfwTQFRInrptpnzyNpmv_ooLKbND9pmpIMOJ0UfkGDfbBtyMqmAt_u1Tod_UOiPPHbUtDaloLA9LBn"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="w-3 h-3 bg-accent-red rounded-full animate-ping absolute"></div>
+<div class="w-3 h-3 bg-accent-red rounded-full relative border-2 border-white"></div>
+</div>
+</div>
+</div>
+<div class="pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-600 font-mono uppercase">
+<p>© 2024 Garrison Plumbing LLC. All Systems Nominal.</p>
+<p>Designed for Durability.</p>
+</div>
+</div>
+</footer>
+</body></html>

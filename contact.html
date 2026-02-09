@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Garrison Plumbing - Request a quote for plumbing services in Austin & Buda, TX. Emergency line: (512) 555-0123.">
+    
+    <title>Contact Us | Garrison Plumbing</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+        @media (min-width: 1024px) {
+            .contact-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        .contact-form {
+            background: var(--color-surface);
+            border: 2px solid var(--color-white);
+            padding: 2.5rem;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-label {
+            display: block;
+            font-family: var(--font-display);
+            font-size: 0.875rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.5rem;
+            color: var(--color-white);
+        }
+        
+        .form-input,
+        .form-select,
+        .form-textarea {
+            width: 100%;
+            padding: 1rem;
+            background: var(--color-background);
+            border: 2px solid var(--color-gray-500);
+            color: var(--color-white);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            transition: border-color 0.2s;
+        }
+        
+        .form-input:focus,
+        .form-select:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--color-primary);
+        }
+        
+        .form-input::placeholder,
+        .form-textarea::placeholder {
+            color: var(--color-gray-500);
+        }
+        
+        .form-select {
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23F59E0B' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 1rem center;
+            background-size: 1.25rem;
+            cursor: pointer;
+        }
+        
+        .form-select option {
+            background: var(--color-background);
+            color: var(--color-white);
+        }
+        
+        .form-textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+        
+        @media (max-width: 640px) {
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .contact-info-card {
+            border: 2px solid var(--color-primary);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            transition: all 0.3s;
+        }
+        
+        .contact-info-card:hover {
+            background: rgba(245, 158, 11, 0.05);
+        }
+        
+        .contact-info-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--color-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-info-icon .material-symbols-outlined {
+            color: var(--color-black);
+            font-size: 24px;
+        }
+        
+        .contact-info-title {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+        
+        .contact-info-value {
+            color: var(--color-gray-300);
+            font-size: 1.125rem;
+        }
+        
+        .contact-info-value a {
+            color: var(--color-white);
+            font-weight: 700;
+            transition: color 0.2s;
+        }
+        
+        .contact-info-value a:hover {
+            color: var(--color-primary);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container nav-inner">
+            <a href="index.html" class="nav-logo">
+                <div class="nav-logo-icon">
+                    <span class="material-symbols-outlined">water_drop</span>
+                </div>
+                <span class="nav-logo-text">GARRISON</span>
+            </a>
+            
+            <div class="nav-menu">
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link" style="color: var(--color-primary);">Contact</a>
+                <button class="btn btn-primary" data-call="+15125550199">Get Garrison</button>
+            </div>
+            
+            <button class="nav-mobile-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+        
+        <div class="mobile-menu" id="mobile-menu">
+            <div class="mobile-menu-links">
+                <a href="services.html" class="mobile-menu-link">Services</a>
+                <a href="about.html" class="mobile-menu-link">About</a>
+                <a href="contact.html" class="mobile-menu-link">Contact</a>
+                <button class="btn btn-primary" style="width: 100%; margin-top: 1rem;" data-call="+15125550199">Get Garrison</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="hero" style="border-bottom-color: var(--color-primary);">
+        <div class="hero-bg">
+            <div style="position: absolute; inset: 0; background: var(--color-background);"></div>
+        </div>
+        <div class="container hero-content" style="padding: 4rem 0;">
+            <span style="font-family: monospace; color: var(--color-primary); text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.875rem;">// INITIATE CONTACT</span>
+            <h1 class="hero-title" style="font-size: 3rem; margin-top: 1rem;">
+                Request a <span class="highlight">Quote</span>
+            </h1>
+            <p class="hero-subtitle">
+                Fill out the form below and we'll get back to you within 24 hours. For emergencies, call our 24/7 line directly.
+            </p>
+        </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="services">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div>
+                    <div class="section-header" style="border-bottom: none; padding-bottom: 0; margin-bottom: 1.5rem;">
+                        <div>
+                            <h2 class="section-title" style="font-size: 1.75rem;">Request Form</h2>
+                            <p class="section-subtitle">// STRUCTURED INQUIRY</p>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" id="quote-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" class="form-input" placeholder="John" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" class="form-input" placeholder="Doe" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="email">Email *</label>
+                                <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="phone">Phone *</label>
+                                <input type="tel" id="phone" name="phone" class="form-input" placeholder="(512) 555-0000" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="projectType">Project Type *</label>
+                            <select id="projectType" name="projectType" class="form-select" required>
+                                <option value="">Select a service...</option>
+                                <option value="emergency">Emergency Repair</option>
+                                <option value="newbuild">New Construction</option>
+                                <option value="remodel">Remodel / Renovation</option>
+                                <option value="leak">Leak Detection</option>
+                                <option value="commercial">Commercial Service</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="timeline">Timeline</label>
+                            <select id="timeline" name="timeline" class="form-select">
+                                <option value="">When do you need service?</option>
+                                <option value="asap">ASAP / Emergency</option>
+                                <option value="week">Within a week</option>
+                                <option value="month">Within a month</option>
+                                <option value="planning">Just planning / Getting quotes</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="address">Property Address</label>
+                            <input type="text" id="address" name="address" class="form-input" placeholder="123 Main St, Austin, TX 78745">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="message">Project Details</label>
+                            <textarea id="message" name="message" class="form-textarea" placeholder="Describe your plumbing needs, any relevant details about your property, and the best time to reach you..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-primary-lg" style="width: 100%;">
+                            <span class="material-symbols-outlined">send</span>
+                            Submit Request
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <div class="section-header" style="border-bottom: none; padding-bottom: 0; margin-bottom: 1.5rem;">
+                        <div>
+                            <h2 class="section-title" style="font-size: 1.75rem;">Direct Lines</h2>
+                            <p class="section-subtitle">// IMMEDIATE ACCESS</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-card" style="border-color: var(--color-red);">
+                        <div class="contact-info-icon" style="background: var(--color-red);">
+                            <span class="material-symbols-outlined">warning</span>
+                        </div>
+                        <h3 class="contact-info-title" style="color: var(--color-red);">Emergency Line</h3>
+                        <p class="contact-info-value">
+                            <a href="tel:+15125550123">(512) 555-0123</a><br>
+                            <span style="font-size: 0.875rem; color: var(--color-gray-500);">24/7 — Average response: 45 min</span>
+                        </p>
+                    </div>
+                    
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <span class="material-symbols-outlined">call</span>
+                        </div>
+                        <h3 class="contact-info-title">General Inquiries</h3>
+                        <p class="contact-info-value">
+                            <a href="tel:+15125550199">(512) 555-0199</a><br>
+                            <span style="font-size: 0.875rem; color: var(--color-gray-500);">Mon-Fri: 7AM - 6PM</span>
+                        </p>
+                    </div>
+                    
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <span class="material-symbols-outlined">mail</span>
+                        </div>
+                        <h3 class="contact-info-title">Email</h3>
+                        <p class="contact-info-value">
+                            <a href="mailto:dispatch@garrison.com">dispatch@garrison.com</a><br>
+                            <span style="font-size: 0.875rem; color: var(--color-gray-500);">Response within 24 hours</span>
+                        </p>
+                    </div>
+                    
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <span class="material-symbols-outlined">location_on</span>
+                        </div>
+                        <h3 class="contact-info-title">Headquarters</h3>
+                        <p class="contact-info-value">
+                            880 Industrial Blvd, Suite 400<br>
+                            Austin, TX 78745<br>
+                            <span style="font-size: 0.875rem; color: var(--color-gray-500);">Serving Buda & Greater Austin</span>
+                        </p>
+                    </div>
+                    
+                    <!-- Map -->
+                    <div class="footer-map" style="height: 200px; margin-top: 1.5rem;">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_q6oO3bS0gCwZggGKa8eSDUfOjxunUj6vNq-peWbFOebdotP3-3-U4lacr36Rqwf6P6SOMUeIjoI7kxvpgKpE6f8x01tN9VkLZG_tIsFeET-KVCPp8UWJ9wSxEapSOprIQ6zVwU3rDIz6NAbonBQIO35rSQEyJ4424U-SqEITN_hQ5xrtdvcB0EtMLS0FzOtfwTQFRInrptpnzyNpmv_ooLKbND9pmpIMOJ0UfkGDfbBtyMqmAt_u1Tod_UOiPPHbUtDaloLA9LBn" alt="Map of Austin area">
+                        <div class="footer-map-pin">
+                            <div class="footer-map-ping"></div>
+                            <div class="footer-map-dot"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">
+                            <span class="material-symbols-outlined">water_drop</span>
+                        </div>
+                        <span class="footer-logo-text">GARRISON</span>
+                    </div>
+                    <p class="footer-tagline">Heavy-duty plumbing solutions for the modern world.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="footer-social-link">IG</a>
+                        <a href="#" class="footer-social-link">FB</a>
+                        <a href="#" class="footer-social-link">LI</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="footer-column-title">Contact Grid</h3>
+                    <div class="footer-contact-item">
+                        <div class="footer-contact-label">Emergency Line</div>
+                        <a href="tel:+15125550123" class="footer-contact-value">(512) 555-0123</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <div class="footer-contact-label">Email</div>
+                        <a href="mailto:dispatch@garrison.com" class="footer-contact-value" style="font-size: 1rem;">dispatch@garrison.com</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="footer-column-title">Navigation</h3>
+                    <ul class="footer-nav-list">
+                        <li class="footer-nav-item"><a href="index.html" class="footer-nav-link">Home</a></li>
+                        <li class="footer-nav-item"><a href="services.html" class="footer-nav-link">Services</a></li>
+                        <li class="footer-nav-item"><a href="about.html" class="footer-nav-link">About</a></li>
+                        <li class="footer-nav-item"><a href="contact.html" class="footer-nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-map">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_q6oO3bS0gCwZggGKa8eSDUfOjxunUj6vNq-peWbFOebdotP3-3-U4lacr36Rqwf6P6SOMUeIjoI7kxvpgKpE6f8x01tN9VkLZG_tIsFeET-KVCPp8UWJ9wSxEapSOprIQ6zVwU3rDIz6NAbonBQIO35rSQEyJ4424U-SqEITN_hQ5xrtdvcB0EtMLS0FzOtfwTQFRInrptpnzyNpmv_ooLKbND9pmpIMOJ0UfkGDfbBtyMqmAt_u1Tod_UOiPPHbUtDaloLA9LBn" alt="Map of Austin area">
+                    <div class="footer-map-pin">
+                        <div class="footer-map-ping"></div>
+                        <div class="footer-map-dot"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2024 Garrison Plumbing LLC. All Systems Nominal.</p>
+                <p>Designed for Durability.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Form submission handler
+        document.getElementById('quote-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // In a real implementation, this would send data to a backend
+            // For now, show a success message
+            const form = this;
+            const submitBtn = form.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            
+            submitBtn.innerHTML = '<span class="material-symbols-outlined">check</span> Request Sent!';
+            submitBtn.style.backgroundColor = '#22C55E';
+            submitBtn.disabled = true;
+            
+            setTimeout(() => {
+                submitBtn.innerHTML = originalText;
+                submitBtn.style.backgroundColor = '';
+                submitBtn.disabled = false;
+                form.reset();
+            }, 3000);
+        });
+    </script>
+</body>
+</html>

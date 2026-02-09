@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Garrison Plumbing Services - Emergency repairs, new construction, remodels, leak detection, and commercial plumbing in Austin & Buda, TX.">
+    
+    <title>Our Services | Garrison Plumbing</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <style>
+        .service-detail {
+            border: 2px solid var(--color-white);
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            position: relative;
+            transition: all 0.3s;
+        }
+        .service-detail:hover {
+            border-color: var(--color-primary);
+        }
+        .service-detail-number {
+            position: absolute;
+            top: -1rem;
+            right: 2rem;
+            background: var(--color-background);
+            padding: 0 0.5rem;
+            font-family: var(--font-display);
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--color-gray-500);
+        }
+        .service-detail-header {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .service-detail-icon {
+            width: 64px;
+            height: 64px;
+            border: 2px solid var(--color-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .service-detail-icon .material-symbols-outlined {
+            font-size: 32px;
+            color: var(--color-primary);
+        }
+        .service-detail-title {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            text-transform: uppercase;
+        }
+        .service-detail-desc {
+            color: var(--color-gray-400);
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+        .service-detail-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+        .service-detail-feature {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 0.875rem;
+            color: var(--color-gray-300);
+        }
+        .service-detail-feature .material-symbols-outlined {
+            color: var(--color-primary);
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container nav-inner">
+            <a href="index.html" class="nav-logo">
+                <div class="nav-logo-icon">
+                    <span class="material-symbols-outlined">water_drop</span>
+                </div>
+                <span class="nav-logo-text">GARRISON</span>
+            </a>
+            
+            <div class="nav-menu">
+                <a href="services.html" class="nav-link" style="color: var(--color-primary);">Services</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <button class="btn btn-primary" data-call="+15125550199">Get Garrison</button>
+            </div>
+            
+            <button class="nav-mobile-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+        
+        <div class="mobile-menu" id="mobile-menu">
+            <div class="mobile-menu-links">
+                <a href="services.html" class="mobile-menu-link">Services</a>
+                <a href="about.html" class="mobile-menu-link">About</a>
+                <a href="contact.html" class="mobile-menu-link">Contact</a>
+                <button class="btn btn-primary" style="width: 100%; margin-top: 1rem;" data-call="+15125550199">Get Garrison</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="hero" style="border-bottom-color: var(--color-blue);">
+        <div class="hero-bg">
+            <div style="position: absolute; inset: 0; background: var(--color-background);"></div>
+        </div>
+        <div class="container hero-content" style="padding: 4rem 0;">
+            <span style="font-family: monospace; color: var(--color-blue); text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.875rem;">// SERVICE CATALOG</span>
+            <h1 class="hero-title" style="font-size: 3rem; margin-top: 1rem;">
+                What We <span class="highlight">Do</span>
+            </h1>
+            <p class="hero-subtitle" style="border-left-color: var(--color-blue);">
+                From emergency repairs to full-scale new construction. Industrial precision for residential and commercial properties.
+            </p>
+        </div>
+    </header>
+
+    <!-- Services Detail Section -->
+    <section class="services">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Full Service Menu</h2>
+                    <p class="section-subtitle">// COMPREHENSIVE PLUMBING SOLUTIONS</p>
+                </div>
+            </div>
+            
+            <!-- Emergency Services -->
+            <div class="service-detail" style="border-color: var(--color-red);">
+                <span class="service-detail-number" style="color: var(--color-red);">01</span>
+                <div class="service-detail-header">
+                    <div class="service-detail-icon" style="border-color: var(--color-red);">
+                        <span class="material-symbols-outlined" style="color: var(--color-red);">warning</span>
+                    </div>
+                    <h3 class="service-detail-title" style="color: var(--color-red);">Emergency Response</h3>
+                </div>
+                <p class="service-detail-desc">
+                    When disaster strikes, Garrison mobilizes. Our 24/7 emergency team responds to burst pipes, severe leaks, sewage backups, and water heater failures with military precision. Average response time: 45 minutes or less in our service area.
+                </p>
+                <div class="service-detail-features">
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        24/7 Availability
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        45-Min Response Time
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Burst Pipe Repair
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Sewage Backup
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Water Heater Emergency
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Flood Mitigation
+                    </div>
+                </div>
+            </div>
+
+            <!-- New Construction -->
+            <div class="service-detail" style="border-color: var(--color-blue);">
+                <span class="service-detail-number" style="color: var(--color-blue);">02</span>
+                <div class="service-detail-header">
+                    <div class="service-detail-icon" style="border-color: var(--color-blue);">
+                        <span class="material-symbols-outlined" style="color: var(--color-blue);">architecture</span>
+                    </div>
+                    <h3 class="service-detail-title" style="color: var(--color-blue);">New Construction</h3>
+                </div>
+                <p class="service-detail-desc">
+                    Partner with Garrison from blueprint to final inspection. We work with contractors and developers to install complete plumbing systems for residential and commercial new builds. Full documentation, code compliance, and warranty coverage included.
+                </p>
+                <div class="service-detail-features">
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Blueprint Review
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Rough-In Installation
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Fixture Installation
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Water Heater Systems
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Inspection Coordination
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        10-Year Warranty
+                    </div>
+                </div>
+            </div>
+
+            <!-- Remodels -->
+            <div class="service-detail">
+                <span class="service-detail-number">03</span>
+                <div class="service-detail-header">
+                    <div class="service-detail-icon">
+                        <span class="material-symbols-outlined">house</span>
+                    </div>
+                    <h3 class="service-detail-title">Remodels & Renovations</h3>
+                </div>
+                <p class="service-detail-desc">
+                    Upgrading your kitchen or bathroom? Garrison handles all plumbing aspects of your renovation. We work around your timeline, coordinate with your general contractor, and ensure your new fixtures perform flawlessly.
+                </p>
+                <div class="service-detail-features">
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Kitchen Remodels
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Bathroom Renovations
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Pipe Replacement
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Fixture Upgrades
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Layout Modifications
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Code Compliance
+                    </div>
+                </div>
+            </div>
+
+            <!-- Leak Detection -->
+            <div class="service-detail">
+                <span class="service-detail-number">04</span>
+                <div class="service-detail-header">
+                    <div class="service-detail-icon">
+                        <span class="material-symbols-outlined">search</span>
+                    </div>
+                    <h3 class="service-detail-title">Leak Detection</h3>
+                </div>
+                <p class="service-detail-desc">
+                    Hidden leaks cause massive damage over time. Garrison uses advanced acoustic and thermal detection technology to locate leaks behind walls, under floors, and in slab foundations—without destructive exploration.
+                </p>
+                <div class="service-detail-features">
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Acoustic Detection
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Thermal Imaging
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Slab Leak Location
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Non-Invasive Methods
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Detailed Reporting
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Repair Recommendations
+                    </div>
+                </div>
+            </div>
+
+            <!-- Commercial -->
+            <div class="service-detail">
+                <span class="service-detail-number">05</span>
+                <div class="service-detail-header">
+                    <div class="service-detail-icon">
+                        <span class="material-symbols-outlined">business</span>
+                    </div>
+                    <h3 class="service-detail-title">Commercial Systems</h3>
+                </div>
+                <p class="service-detail-desc">
+                    From office buildings to restaurants, Garrison handles commercial-scale plumbing with industrial-grade expertise. We understand the unique demands of commercial properties—minimal downtime, maximum efficiency.
+                </p>
+                <div class="service-detail-features">
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Office Buildings
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Restaurants & Kitchens
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Retail Spaces
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Maintenance Contracts
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Backflow Testing
+                    </div>
+                    <div class="service-detail-feature">
+                        <span class="material-symbols-outlined">check_circle</span>
+                        Grease Trap Service
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="trust">
+        <div class="trust-texture"></div>
+        <div class="container trust-content">
+            <div>
+                <span class="trust-label">READY TO START?</span>
+                <h2 class="trust-title" style="font-size: 2.5rem;">
+                    Get Your <span>Free Quote</span>
+                </h2>
+            </div>
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                <button class="btn btn-primary btn-primary-lg" data-call="+15125550199" style="border-color: var(--color-black);">
+                    <span class="material-symbols-outlined">call</span>
+                    Call Now
+                </button>
+                <a href="contact.html" class="btn" style="background: var(--color-background); color: var(--color-white); padding: 1rem 2rem; font-size: 1.125rem; border: 2px solid var(--color-background);">Request Quote</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">
+                            <span class="material-symbols-outlined">water_drop</span>
+                        </div>
+                        <span class="footer-logo-text">GARRISON</span>
+                    </div>
+                    <p class="footer-tagline">Heavy-duty plumbing solutions for the modern world.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="footer-social-link">IG</a>
+                        <a href="#" class="footer-social-link">FB</a>
+                        <a href="#" class="footer-social-link">LI</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="footer-column-title">Contact Grid</h3>
+                    <div class="footer-contact-item">
+                        <div class="footer-contact-label">Emergency Line</div>
+                        <a href="tel:+15125550123" class="footer-contact-value">(512) 555-0123</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <div class="footer-contact-label">Email</div>
+                        <a href="mailto:dispatch@garrison.com" class="footer-contact-value" style="font-size: 1rem;">dispatch@garrison.com</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="footer-column-title">Navigation</h3>
+                    <ul class="footer-nav-list">
+                        <li class="footer-nav-item"><a href="index.html" class="footer-nav-link">Home</a></li>
+                        <li class="footer-nav-item"><a href="services.html" class="footer-nav-link">Services</a></li>
+                        <li class="footer-nav-item"><a href="about.html" class="footer-nav-link">About</a></li>
+                        <li class="footer-nav-item"><a href="contact.html" class="footer-nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-map">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_q6oO3bS0gCwZggGKa8eSDUfOjxunUj6vNq-peWbFOebdotP3-3-U4lacr36Rqwf6P6SOMUeIjoI7kxvpgKpE6f8x01tN9VkLZG_tIsFeET-KVCPp8UWJ9wSxEapSOprIQ6zVwU3rDIz6NAbonBQIO35rSQEyJ4424U-SqEITN_hQ5xrtdvcB0EtMLS0FzOtfwTQFRInrptpnzyNpmv_ooLKbND9pmpIMOJ0UfkGDfbBtyMqmAt_u1Tod_UOiPPHbUtDaloLA9LBn" alt="Map of Austin area">
+                    <div class="footer-map-pin">
+                        <div class="footer-map-ping"></div>
+                        <div class="footer-map-dot"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2024 Garrison Plumbing LLC. All Systems Nominal.</p>
+                <p>Designed for Durability.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
